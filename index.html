@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon" />
+    <title>PIIT</title>
+
+    <!-- Bootstrap link-->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Swiper -->
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+    <!-- Custom -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .programe-process .container>.row{
+            border-radius: var(--spacing-4, 24px);
+            background: var(--color-white, #FFF);
+
+            /* shadow/xl */
+            box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.10);
+        }
+        ul.icon-text-list{
+            list-style: none;
+            padding: 0;
+        }
+        ul.icon-text-list>li{
+            position: relative;
+            padding-left: 26px;
+        }
+        ul.icon-text-list>li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 16px;
+            height: 16px;
+            background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none'><path d='M9 1.5L11.3175 6.195L16.5 6.9525L12.75 10.605L13.635 15.765L9 13.3275L4.365 15.765L5.25 10.605L1.5 6.9525L6.6825 6.195L9 1.5Z' stroke='currentColor' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+        }
+        .img-container{
+            border-radius: var(--spacing-3, 16px);
+            overflow: hidden;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!-- Navbar Starts Here -->
+        <div class="nav-bar container-fluid fixed-top z1">
+            <div class="row d-flex align-items-center justify-content-between px-3 px-md-0">
+                <div class="col-auto header-logo">
+                    <a href="/">
+                        <img class="img-fluid" src="assets/images/piit-logo.png" alt="PIIT Logo" style="height: 55px;">
+                    </a>
+                </div>
+
+                <!-- Links -->
+                <div class="col-auto nav-bar-links">
+                    <ul class="d-flex gap-4">
+                        <li class="dropdown">
+                            <a class="dropdown-item dropdown-toggle p-0" href="#">Programs</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-item dropdown-toggle p-0" href="#">About Us</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-item dropdown-toggle p-0" href="#">Admission</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-item dropdown-toggle p-0" href="#">Student Life</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="dropdown-item dropdown-toggle p-0" href="#">Industry Connect</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-auto nav-btn">
+                    <a href="" class="btn-primary btn-regular btn-pills">Book a free consultation</a>
+                </div>
+                <div class="col-auto nav-toggle-icon">
+                    <button type="button" class="btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor" d="M3 6a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1m1.25 6a.75.75 0 0 1 .75-.75h15.19l-1.22-1.22a.75.75 0 1 1 1.06-1.06l2.5 2.5a.75.75 0 0 1 0 1.06l-2.5 2.5a.75.75 0 1 1-1.06-1.06l1.22-1.22H5a.75.75 0 0 1-.75-.75M4 17a1 1 0 1 0 0 2h12a1 1 0 1 0 0-2z"/>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+        <!-- Navbar Ends Here -->
+    </header>
+
+    <div class="content-wrapper">
+
+        <div class="position-relative overflow-hidden">
+            <div class="container">
+                <h1 class="text-h1 color-primary text-center pb-3">
+                    Learn. Intern. Earn.
+                </h1>
+                <h5 class="text-h5 text-center">
+                    India’s first industry-driven IT institute, built on Porlob Technologies’ expertise
+                </h5>
+                <div class="row mt-4 g-2 justify-content-center">
+                    <div class="col-12">
+                        <p class="text-para text-center">
+                            Designed to get you industry ready with
+                        </p>
+                    </div>
+                    <div class="col-auto">
+                        <div class="icon-text">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                                <path d="M15.2 6.30001C15.0168 6.48694 14.9142 6.73826 14.9142 7.00001C14.9142 7.26176 15.0168 7.51308 15.2 7.70001L16.8 9.30001C16.9869 9.48324 17.2383 9.58587 17.5 9.58587C17.7618 9.58587 18.0131 9.48324 18.2 9.30001L21.97 5.53001C22.4728 6.6412 22.6251 7.87924 22.4065 9.07916C22.1878 10.2791 21.6087 11.3839 20.7463 12.2463C19.8839 13.1087 18.7791 13.6878 17.5792 13.9065C16.3792 14.1251 15.1412 13.9728 14.03 13.47L7.12001 20.38C6.72218 20.7778 6.18262 21.0013 5.62001 21.0013C5.0574 21.0013 4.51783 20.7778 4.12001 20.38C3.72218 19.9822 3.49869 19.4426 3.49869 18.88C3.49869 18.3174 3.72218 17.7778 4.12001 17.38L11.03 10.47C10.5272 9.35882 10.3749 8.12078 10.5936 6.92087C10.8122 5.72095 11.3913 4.61617 12.2537 3.75373C13.1162 2.8913 14.221 2.31218 15.4209 2.09355C16.6208 1.87493 17.8588 2.02718 18.97 2.53001L15.21 6.29001L15.2 6.30001Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Hands-on training
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="icon-text">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                                <path d="M13.5 2L3.5 14H12.5L11.5 22L21.5 10H12.5L13.5 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Live projects
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="icon-text">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                                <path d="M12.5 15C16.366 15 19.5 11.866 19.5 8C19.5 4.13401 16.366 1 12.5 1C8.63401 1 5.5 4.13401 5.5 8C5.5 11.866 8.63401 15 12.5 15Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8.71 13.89L7.5 23L12.5 20L17.5 23L16.29 13.88" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Guaranteed internship
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="img-fluid text-center">
+                            <img src="assets/images/homepage-img.png" alt="Banner Image" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-10 mt-0">
+                        <div class="row count-container p-md-5 p-3">
+                            <div class="col-lg-3 col-6 mb-lg-0 mb-3">
+                                <h2 class="text-h2 color-primary">
+                                    <span>10</span>+
+                                </h2>
+                                <p class="text-para">Expert-Led Industry Ready Programs</p>
+                            </div>
+                            <!-- <div class="col-auto"><div class="divider"></div></div> -->
+                            <div class="col-lg-3 col-6 mb-lg-0 mb-3 divider">
+                                <h2 class="text-h2 color-primary">
+                                    <span>15</span>+
+                                </h2>
+                                <p class="text-para">Years of Porlob’s Industry Expertise</p>
+                            </div>
+                            <!-- <div class="col-auto"><div class="divider"></div></div> -->
+                            <div class="col-lg-3 col-6 divider">
+                                <h2 class="text-h2 color-primary">
+                                    <span>50</span>+
+                                </h2>
+                                <p class="text-para">Hiring Partners and Growing</p>
+                            </div>
+                            <!-- <div class="col-auto"><div class="divider"></div></div> -->
+                            <div class="col-lg-3 col-6 divider">
+                                <h2 class="text-h2 color-primary">
+                                    <span>100</span>%
+                                </h2>
+                                <p class="text-para">Guaranteed Internships for Every Student</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sticky-background"></div>
+        
+            <div class="text-slide-wrapper">
+                <div class="text-slide" id="textTrack">
+                    <p class="text-para">Hands-on Training</p>
+                    <p class="text-para">Career-Focused Curriculum</p>
+                    <p class="text-para">Job-Ready Skills</p>
+                    <p class="text-para">Industry Mentorship</p>
+                    <p class="text-para">1:1 Guidance</p>
+                    <p class="text-para">Real-World Experience</p>
+                    <p class="text-para">Placement Support</p>
+                    <p class="text-para">Hands-on Training</p>
+                    <p class="text-para">Flexible Learning</p>
+                    <p class="text-para">Expert Faculty</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="container my-5">
+            <div class="row g-lg-4 g-5 pt-3 align-items-center">
+                <div class="col-lg-5">
+                    <h3 class="text-h3 color-primary mb-4">
+                        Trusted by Industry Leaders. Powered by Porlob.
+                    </h3>
+                    <p class="text-para mb-4">
+                        PIIT is powered by Porlob Technologies, an IT company that has already worked with brands 
+                        like HDFC, Dabur, Cipla, TIFR, Netflix and many more. With over 100 projects delivered across 
+                        India, UAE, USA, and UK, we know the IT world inside out. That same experience shapes our programs. 
+                        That means you don’t just study theory, you learn the skills companies look for when they hire.
+                    </p>
+                    <div class="d-flex flex-wrap align-items-center gap-2">
+                        <a href="" class="btn-secondary btn-regular">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M5.83334 8.33337L10 12.5L14.1667 8.33337" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M10 12.5V2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Download Porlob's brochure
+                        </a>
+                        <a href="" class="btn-link btn-small">
+                            porlob.com
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M15 10.8333V15.8333C15 16.2754 14.8244 16.6993 14.5118 17.0118C14.1993 17.3244 13.7754 17.5 13.3333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V6.66667C2.5 6.22464 2.67559 5.80072 2.98816 5.48816C3.30072 5.17559 3.72464 5 4.16667 5H9.16667" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12.5 2.5H17.5V7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8.33331 11.6667L17.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7 trusted-section">
+                    <div class="row">
+                        <div class="col-sm-3 col-6 d-flex flex-column gap-3">
+                            <div class="logo">
+                                <img src="assets/images/logo/Doordash.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/Discord.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/Docusign.png" alt="Logo" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-6 d-flex flex-column gap-3" style="margin-top: -30px;">
+                            <div class="logo">
+                                <img src="assets/images/logo/Doordash.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/wealthsimple.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/miro.png" alt="Logo" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-6 d-flex flex-column gap-3" style="margin-top: 30px;">
+                            <div class="logo">
+                                <img src="assets/images/logo/microsoft.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/zoom.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/drips.png" alt="Logo" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-6 d-flex flex-column gap-3">
+                            <div class="logo">
+                                <img src="assets/images/logo/Docker.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/Dribble.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <div class="logo">
+                                <img src="assets/images/logo/Zapier.png" alt="Logo" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="training-highlights p-md-5 p-4">
+            <div class="container">
+                <h3 class="text-h3 color-primary text-center">
+                    Why PIIT is Different?
+                </h3>
+                <p class="text-para semibold text-center mb-4">Most institutes only teach. We train.</p>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="img-fluid text-center h-100">
+                            <img src="assets/images/training-img.png" alt="Banner Image" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100">
+                                    <h5 class="text-h5 color-light number mb-4">1</h5>
+                                    <h5 class="text-h5 color-primary mb-4">Real projects, not just theory</h5>
+                                    <p class="text-para">
+                                        You won’t spend months just reading slides or copying code from the board. 
+                                        At PIIT, you’ll actually build projects that solve real problems. 
+                                        By the time you finish, you’ll have a portfolio you can proudly show to employers.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="card h-100">
+                                    <h5 class="text-h5 color-light number mb-4">2</h5>
+                                    <h5 class="text-h5 color-primary mb-4">Internships with every program</h5>
+                                    <p class="text-para">
+                                        Learning doesn’t stop in the classroom. Every program at PIIT comes with an 
+                                        internship built in. You get to work in real environments, 
+                                        deal with real challenges, and get the experience that makes you stand out.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="card h-100">
+                                    <h5 class="text-h5 color-light number mb-4">3</h5>
+                                    <h5 class="text-h5 color-primary mb-4">Learn from global brand experts</h5>
+                                    <p class="text-para">
+                                        Your trainers aren’t just teachers, they’re professionals who’ve worked 
+                                        with companies like HDFC, Dabur, Cipla, and more. 
+                                        They bring stories, lessons, and practical insights you’ll never find in a textbook.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="card h-100">
+                                    <h5 class="text-h5 color-light number mb-4">4</h5>
+                                    <h5 class="text-h5 color-primary mb-4">Job-ready, not exam-ready</h5>
+                                    <p class="text-para">
+                                        We’re not here to help you just pass tests. We’re here to help you land jobs. 
+                                        That means focusing on the skills companies actually want right now, 
+                                        from coding languages to problem-solving to working in teams.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hiring-partners py-5 text-center">
+            <h3 class="text-h3 color-primary mb-5">Our Hiring Partners</h3>
+            <div class="hiring-slide-wrapper mb-4" id="logoTrack">
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/porlob.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/traffic-hq.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/itmines.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/logo/microsoft.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/porlob.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/traffic-hq.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/itmines.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/logo/microsoft.png" alt="Logo" class="img-fluid">
+                </div>
+            </div>
+            <!-- Second -->
+            <div class="hiring-slide-wrapper second mb-4">
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/porlob.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/traffic-hq.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/itmines.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/logo/microsoft.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/porlob.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/traffic-hq.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/hiring-logo/itmines.png" alt="Logo" class="img-fluid">
+                </div>
+                <div class="hiring-slide">
+                    <img src="assets/images/logo/microsoft.png" alt="Logo" class="img-fluid">
+                </div>
+            </div>
+
+            <a href="" class="btn-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                    <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Start Learning
+            </a>
+        </section>
+
+        <section class="programs-section p-md-5 p-4">
+            <div class="container">
+                <h3 class="text-h3 color-primary text-center">Explore Our Programs</h3>
+                <p class="text-para fw-medium w-xl-75 text-center mb-4 lh-150">
+                    At PIIT, every course is certification-based, comes with 100+ projects & case studies, 
+                    and ends with a 6-month internship at Porlob or our hiring partners.
+                </p>
+                <div class="row g-4">
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Java-Thumbnail.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Master Java Development
+                            </h5>
+                            <p class="text-para mb-3">
+                                Build apps, tools, and enterprise solutions with Java. From basics to advanced, you’ll code like a pro.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Python-Thumbnail.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Master Python Development
+                            </h5>
+                            <p class="text-para mb-3">
+                                Learn the language behind AI, data, and automation. Start simple, end up solving real-world problems.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Web-Dev.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Master Web Development
+                            </h5>
+                            <p class="text-para mb-3">
+                                Design and develop fully functioning websites from scratch. HTML to React, you’ll cover it all.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Flutter-Thumbnail.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Master Flutter Development
+                            </h5>
+                            <p class="text-para mb-3">
+                                Create mobile apps for Android and iOS with one codebase. Learn, build, and publish your own app ideas.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Software-testing.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Software Testing & Automation
+                            </h5>
+                            <p class="text-para mb-3">
+                                Master manual and automated testing tools with confidence. Be the reason products launch smooth, stable, and bug-free.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/UIUX.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Master UI/UX Designing
+                            </h5>
+                            <p class="text-para mb-3">
+                                Design apps and websites people love to use. Turn ideas into experiences that look great and feel effortless.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6">
+                        <div class="program-card h-100 p-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programs-images/Digital-Marketing.png" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 color-primary mb-3">
+                                Digital Marketing Pro
+                            </h5>
+                            <p class="text-para mb-3">
+                                Learn SEO, ads, and social media that drive results. Turn clicks into customers with real strategies.
+                            </p>
+
+                            <div class="text-small d-flex align-items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <g clip-path="url(#clip0_771_2029)">
+                                        <path d="M9 16.5C13.1421 16.5 16.5 13.1421 16.5 9C16.5 4.85786 13.1421 1.5 9 1.5C4.85786 1.5 1.5 4.85786 1.5 9C1.5 13.1421 4.85786 16.5 9 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9 4.5V9L12 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_771_2029">
+                                        <rect width="18" height="18" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                3 Months training
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 my-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9 11.25C11.8995 11.25 14.25 8.8995 14.25 6C14.25 3.10051 11.8995 0.75 9 0.75C6.10051 0.75 3.75 3.10051 3.75 6C3.75 8.8995 6.10051 11.25 9 11.25Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.1575 10.4174L5.25 17.2499L9 14.9999L12.75 17.2499L11.8425 10.4099" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                6 Months internship with certification
+                            </div>
+                            <div class="text-small d-flex align-items-center gap-2 mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <path d="M9.75 1.5L2.25 10.5H9L8.25 16.5L15.75 7.5H9L9.75 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Work on live projects
+                            </div>
+
+                            <div class="d-flex flex-wrap gap-2 justify-content-between">
+                                <a href="" class="btn-secondary btn-regular">View Program</a>
+                                <a href="" class="btn-primary btn-regular">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                        <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    Enroll Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="programe-standout p-md-5 p-4">
+            <div class="container">
+                <h3 class="text-h3 color-light text-center">Why Our Programs Stand Out</h3>
+                <p class="text-para fw-medium color-light w-xl-75 text-center mb-4 lh-150">
+                    At PIIT, every course is certification-based, comes with 100+ projects & case studies, 
+                    and ends with a 6-month internship at Porlob or our hiring partners.
+                </p>
+                <div class="row g-4">
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/Industry-Focused-Training.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Industry-Focused Training
+                            </h5>
+                            <p class="text-para">
+                                Hands-on projects with the same tools top IT companies use.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/Learn-from-Industry-Experts.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Learn from Industry Experts
+                            </h5>
+                            <p class="text-para">
+                                Hands-on projects with the same tools top IT companies use.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/AI-Integrated-Curriculum.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                AI-Integrated Curriculum
+                            </h5>
+                            <p class="text-para">
+                                Hands-on projects with the same tools top IT companies use.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/AI-Integrated-Curriculum.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Work in a Live Environment
+                            </h5>
+                            <p class="text-para">
+                                Collaborate with professionals on real projects while learning.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/Freelance-Pathways.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Startup & Freelance Pathways
+                            </h5>
+                            <p class="text-para">
+                                Get mentorship to launch your own venture or grow as a freelancer.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/Placement-Support.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Internship & Placement Support
+                            </h5>
+                            <p class="text-para">
+                                6-month internship at Porlob plus access to our hiring partners.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/Powerful-Portfolio.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Build a Strong & Powerful Portfolio
+                            </h5>
+                            <p class="text-para">
+                                Graduate with a showcase of live, industry-level projects.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                        <div class="p-card h-100 ps-sm-4 p-3">
+                            <div class="image-container mb-3">
+                                <img src="assets/images/programe-standout/career-skill.svg" alt="Logo" class="img-fluid">
+                            </div>
+                            <h5 class="text-h5 mb-3 color-primary">
+                                Career-Ready Skills
+                            </h5>
+                            <p class="text-para">
+                                Programs designed with direct input from industry so you learn exactly what employers look for.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="programe-process p-md-5 p-4">
+            <div class="container">
+                <h3 class="text-h3 color-primary text-center">Our Program Process</h3>
+                <p class="text-para fw-medium w-xl-75 text-center mb-5 lh-150">
+                    At PIIT, every course is certification-based, comes with 100+ projects & case studies, 
+                    and ends with a 6-month internship at Porlob or our hiring partners.
+                </p>
+                <div class="row p-4 mb-5">
+                    <div class="col-lg-6 mb-lg-0 mb-4 ps-lg-0">
+                        <div class="icon-text mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M2 3H8C9.06087 3 10.0783 3.42143 10.8284 4.17157C11.5786 4.92172 12 5.93913 12 7V21C12 20.2044 11.6839 19.4413 11.1213 18.8787C10.5587 18.3161 9.79565 18 9 18H2V3Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 3H16C14.9391 3 13.9217 3.42143 13.1716 4.17157C12.4214 4.92172 12 5.93913 12 7V21C12 20.2044 12.3161 19.4413 12.8787 18.8787C13.4413 18.3161 14.2044 18 15 18H22V3Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Step 1: Learn
+                        </div>
+                        <h4 class="text-h4 color-primary mb-3">Master the fundamentals in the classroom</h4>
+                        <p class="text-para mb-3">
+                            Hands-on sessions at our Mulund center give you clarity and confidence from day one.
+                        </p>
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Direct mentor interaction
+                                    </li>
+                                    <li class="mb-2">
+                                        Offline, structured modules
+                                    </li>
+                                    <li>
+                                        Regular assessments and feedback
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Practical, not just theory
+                                    </li>
+                                    <li class="mb-2">
+                                        Updated curriculum with industry input
+                                    </li>
+                                    <li>
+                                        Peer learning environment
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="" class="btn-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Start Leaning
+                        </a>
+                    </div>
+                    <div class="col-lg-6 pe-lg-0">
+                        <div class="img-container h-100">
+                            <img src="assets/images/programe-progress/Course-learn.png" alt="Image" class="img-100 object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row p-4 mb-5">
+                    <div class="col-lg-6 mb-lg-0 mb-4 ps-lg-0">
+                        <div class="icon-text mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M11 4H4C3.46957 4 2.96086 4.21071 2.58579 4.58579C2.21071 4.96086 2 5.46957 2 6V20C2 20.5304 2.21071 21.0391 2.58579 21.4142C2.96086 21.7893 3.46957 22 4 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18.5 2.50023C18.8978 2.1024 19.4374 1.87891 20 1.87891C20.5626 1.87891 21.1022 2.1024 21.5 2.50023C21.8978 2.89805 22.1213 3.43762 22.1213 4.00023C22.1213 4.56284 21.8978 5.1024 21.5 5.50023L12 15.0002L8 16.0002L9 12.0002L18.5 2.50023Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Step 2: Practice
+                        </div>
+                        <h4 class="text-h4 color-primary mb-3">Turn knowledge into skills</h4>
+                        <p class="text-para mb-3">
+                            Work on live-style projects that mirror real industry challenges.
+                        </p>
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        100+ projects across fintech, eCommerce, healthcare, etc.
+                                    </li>
+                                    <li class="mb-2">
+                                        GitHub-ready codebase for every student
+                                    </li>
+                                    <li>
+                                        Learn collaboration using industry tools
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Team-based project cycles
+                                    </li>
+                                    <li class="mb-2">
+                                        Exposure to client scenarios
+                                    </li>
+                                    <li>
+                                        Portfolio-building work
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="" class="btn-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Start Leaning
+                        </a>
+                    </div>
+                    <div class="col-lg-6 pe-lg-0">
+                        <div class="img-container h-100">
+                            <img src="assets/images/programe-progress/Course-practice.png" alt="Image" class="img-100 object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row p-4 mb-5">
+                    <div class="col-lg-6 mb-lg-0 mb-4 ps-lg-0">
+                        <div class="icon-text mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M23 20.9999V18.9999C22.9993 18.1136 22.7044 17.2527 22.1614 16.5522C21.6184 15.8517 20.8581 15.3515 20 15.1299" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 3.12988C16.8604 3.35018 17.623 3.85058 18.1676 4.55219C18.7122 5.2538 19.0078 6.11671 19.0078 7.00488C19.0078 7.89305 18.7122 8.75596 18.1676 9.45757C17.623 10.1592 16.8604 10.6596 16 10.8799" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Step 3: Intern
+                        </div>
+                        <h4 class="text-h4 color-primary mb-3">Step into the real world</h4>
+                        <p class="text-para mb-3">
+                            A 6-month guaranteed internship where you gain practical, day-to-day industry experience.
+                        </p>
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Internships at Porlob or partner companies
+                                    </li>
+                                    <li class="mb-2">
+                                        Direct client exposure
+                                    </li>
+                                    <li>
+                                        Apply classroom learning on projects
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Work under senior developers/designers
+                                    </li>
+                                    <li class="mb-2">
+                                        Learn professional communication
+                                    </li>
+                                    <li>
+                                        Build references for future jobs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="" class="btn-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Start Leaning
+                        </a>
+                    </div>
+                    <div class="col-lg-6 pe-lg-0">
+                        <div class="img-container h-100">
+                            <img src="assets/images/programe-progress/Course-intern.png" alt="Image" class="img-100 object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row p-4 mb-5">
+                    <div class="col-lg-6 mb-lg-0 mb-4 ps-lg-0">
+                        <div class="icon-text mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M7 11L11 2C11.7956 2 12.5587 2.31607 13.1213 2.87868C13.6839 3.44129 14 4.20435 14 5V9H19.66C19.9499 8.99672 20.2371 9.0565 20.5016 9.17522C20.7661 9.29393 21.0016 9.46873 21.1919 9.68751C21.3821 9.90629 21.5225 10.1638 21.6033 10.4423C21.6842 10.7207 21.7035 11.0134 21.66 11.3L20.28 20.3C20.2077 20.7769 19.9654 21.2116 19.5979 21.524C19.2304 21.8364 18.7623 22.0055 18.28 22H7M7 11V22M7 11H4C3.46957 11 2.96086 11.2107 2.58579 11.5858C2.21071 11.9609 2 12.4696 2 13V20C2 20.5304 2.21071 21.0391 2.58579 21.4142C2.96086 21.7893 3.46957 22 4 22H7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Step 4: Get Hired
+                        </div>
+                        <h4 class="text-h4 color-primary mb-3">Bridge straight to your career</h4>
+                        <p class="text-para mb-3">
+                            Placement support ensures your learning turns into a job offer.
+                        </p>
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Soft-skill and communication training
+                                    </li>
+                                    <li class="mb-2">
+                                        Placement drives with MNCs and startups
+                                    </li>
+                                    <li>
+                                        High success rate of placed students
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Access to Porlob’s hiring network
+                                    </li>
+                                    <li class="mb-2">
+                                        Resume and portfolio guidance
+                                    </li>
+                                    <li>
+                                        Mock interviews and prep
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="" class="btn-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Start Leaning
+                        </a>
+                    </div>
+                    <div class="col-lg-6 pe-lg-0">
+                        <div class="img-container h-100">
+                            <img src="assets/images/programe-progress/Course-get-hired.png" alt="Image" class="img-100 object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row p-4">
+                    <div class="col-lg-6 mb-lg-0 mb-4 ps-lg-0">
+                        <div class="icon-text mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M23 20.9999V18.9999C22.9993 18.1136 22.7044 17.2527 22.1614 16.5522C21.6184 15.8517 20.8581 15.3515 20 15.1299" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 3.12988C16.8604 3.35018 17.623 3.85058 18.1676 4.55219C18.7122 5.2538 19.0078 6.11671 19.0078 7.00488C19.0078 7.89305 18.7122 8.75596 18.1676 9.45757C17.623 10.1592 16.8604 10.6596 16 10.8799" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Step 5: Grow
+                        </div>
+                        <h4 class="text-h4 color-primary mb-3">Go beyond the 9-to-5</h4>
+                        <p class="text-para mb-3">
+                            We don’t just prepare you for jobs, we help you build your career in multiple paths.
+                        </p>
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Mentorship for freelancing and startups
+                                    </li>
+                                    <li class="mb-2">
+                                        Guidance on personal branding
+                                    </li>
+                                    <li>
+                                        Exposure to entrepreneurship tools
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <ul class="icon-text-list">
+                                    <li class="mb-2">
+                                        Technical mentoring after course completion
+                                    </li>
+                                    <li class="mb-2">
+                                        Support with freelancing platforms
+                                    </li>
+                                    <li>
+                                        Lifelong alumni network
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="" class="btn-primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
+                                <path d="M8 9.16659L10.5 11.6666L18.8333 3.33325" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M18 10V15.8333C18 16.2754 17.8244 16.6993 17.5118 17.0118C17.1993 17.3244 16.7754 17.5 16.3333 17.5H4.66667C4.22464 17.5 3.80072 17.3244 3.48816 17.0118C3.17559 16.6993 3 16.2754 3 15.8333V4.16667C3 3.72464 3.17559 3.30072 3.48816 2.98816C3.80072 2.67559 4.22464 2.5 4.66667 2.5H13.8333" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Start Leaning
+                        </a>
+                    </div>
+                    <div class="col-lg-6 pe-lg-0">
+                        <div class="img-container h-100">
+                            <img src="assets/images/programe-progress/Course-grow.png" alt="Image" class="img-100 object-fit-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="programe-advantage p-md-5 p-4">
+            <div class="container">
+                <h3 class="text-h3 color-primary text-center">Program Advantage</h3>
+                <p class="text-para fw-medium w-xl-75 text-center mb-5 lh-150">
+                    Boost your resume and showcase skills in ethical hacking, defensive cybersecurity, 
+                    malware analysis, enterprise security, and other cutting-edge cybersecurity technologies. 
+                    Earn a Microsoft certificate to become a globally recognized specialist.
+                </p>
+
+                <div class="slider-container" style="height: 500px; width: 100%;">
+                    <!-- Slider Container -->
+                    <div class="certificate-slider swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                        <img src="certificate1.png" alt="Certificate 1">
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                        <img src="certificate2.png" alt="Certificate 2">
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                        <img src="certificate3.png" alt="Certificate 3">
+                        </div>
+                    </div>
+
+                    <!-- Pagination (optional) -->
+                    <div class="swiper-pagination"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+
+
+
+
+
+
+
+<!-- Buttons -->
+    <h1 style="margin-top: 200px;">PIIT</h1>
+    <button class="btn-primary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <g clip-path="url(#clip0_40_12114)">
+                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+                <clipPath id="clip0_40_12114">
+                <rect width="20" height="20" fill="currentColor"/>
+                </clipPath>
+            </defs>
+        </svg>
+        Submit
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <g clip-path="url(#clip0_40_12114)">
+            <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_40_12114">
+            <rect width="20" height="20" fill="currentColor"/>
+            </clipPath>
+        </defs>
+        </svg>
+    </button>
+    <button class="btn-primary btn-regular">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <g clip-path="url(#clip0_40_12114)">
+                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+                <clipPath id="clip0_40_12114">
+                <rect width="20" height="20" fill="currentColor"/>
+                </clipPath>
+            </defs>
+        </svg>
+        Submit
+    </button>
+    <button class="btn-primary btn-small">Submit</button>
+    <br><br>
+    <button class="btn-primary btn-pills">Primary Pills</button>
+    <button class="btn-primary btn-regular btn-pills">Primary Pills</button>
+    <button class="btn-primary btn-small btn-pills">Primary Pills</button>
+    <br><br>
+    <button class="btn-secondary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <g clip-path="url(#clip0_40_12114)">
+            <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_40_12114">
+            <rect width="20" height="20" fill="currentColor"/>
+            </clipPath>
+        </defs>
+        </svg>
+        Secondary
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <g clip-path="url(#clip0_40_12114)">
+            <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_40_12114">
+            <rect width="20" height="20" fill="currentColor"/>
+            </clipPath>
+        </defs>
+        </svg>
+    </button>
+    <button class="btn-secondary btn-regular">Secondary</button>
+    <button class="btn-secondary btn-small">Secondary</button>
+    <br><br>
+    <button class="btn-secondary btn-pills">Secondary Pills</button>
+    <button class="btn-secondary btn-regular btn-pills">Secondary Pills</button>
+    <button class="btn-secondary btn-small btn-pills">Secondary Pills</button>
+
+    <hr>
+    <br>
+    <h1 class="btn-link">
+        Button Link
+    </h1>
+    <br><br>
+    <button class="btn-link">Button Link</button>
+
+    <button class="btn-link btn-small">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <g clip-path="url(#clip0_40_12114)">
+                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <defs>
+                <clipPath id="clip0_40_12114">
+                <rect width="20" height="20" fill="currentColor"/>
+                </clipPath>
+            </defs>
+        </svg>
+        Button Link
+    </button>
+
+    <!-- JQuery -->
+    <script src="assets/js/jquery.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper -->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!-- Custom -->
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Clone once via JS (not in HTML) for smooth infinite loop
+        const track = document.getElementById("textTrack");
+        track.innerHTML += track.innerHTML;
+
+        const logoTracks = document.querySelectorAll(".hiring-slide-wrapper");
+
+        logoTracks.forEach(track => {
+            track.innerHTML += track.innerHTML;
+        });
+
+        // Certificate Swiper
+        const swiper = new Swiper('.certificate-slider', {
+            loop: true,
+            autoplay: {
+            delay: 3000, // auto slide every 3s
+            disableOnInteraction: false,
+            },
+            centeredSlides: true,
+            slidesPerView: 1,
+            pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            },
+        });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon" />
+        <title>PIIT</title>
+
+        <!-- Bootstrap link-->
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Swiper -->
+        <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+        <!-- Custom -->
+        <link rel="stylesheet" href="assets/css/style.css">
+        <style>
+                .programe-process .container>.row {
+                        border-radius: var(--spacing-4, 24px);
+                        background: var(--color-white, #FFF);
+
+                        /* shadow/xl */
+                        box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.10);
+                }
+
+                ul.icon-text-list {
+                        list-style: none;
+                        padding: 0;
+                }
+
+                ul.icon-text-list>li {
+                        position: relative;
+                        padding-left: 26px;
+                }
+
+                ul.icon-text-list>li::before {
+                        content: "";
+                        position: absolute;
+                        left: 0;
+                        top: 4px;
+                        width: 16px;
+                        height: 16px;
+                        background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 18 18' fill='none'><path d='M9 1.5L11.3175 6.195L16.5 6.9525L12.75 10.605L13.635 15.765L9 13.3275L4.365 15.765L5.25 10.605L1.5 6.9525L6.6825 6.195L9 1.5Z' stroke='currentColor' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+                }
+
+                .img-container {
+                        border-radius: var(--spacing-3, 16px);
+                        overflow: hidden;
+                }
+
+                .feature3 {
+                        border-radius: var(--spacing-4, 24px);
+                        background: var(--color-primary-500, #5B4DA0);
+                }
+
+                .our-promise {
+                        background: var(--Colors-light-bg, #F9F8FF);
+                }
+
+                .quote {
+                        max-width: 800px;
+                        position: relative;
+                }
+
+                .quote {
+                        border-radius: var(--spacing-3, 16px);
+                        background: var(--color-primary-900, #1C1733);
+                        box-shadow: 4px 4px 0 0 rgba(0, 0, 0, 0.25);
+                }
+
+                .left-quote {
+                        position: absolute;
+                        left: -67px;
+                }
+
+                .right-quote {
+                        position: absolute;
+                        bottom: 0;
+                        right: -70px;
+                }
+
+                .feature-number-img {
+                        position: absolute;
+                        top: -53px;
+                        left: -28px;
+                        z-index: -1;
+                }
+
+                @media (min-width: 768px) and (max-width: 991px) {
+                        .col-lg-4 {
+                                margin-top: 50px !important;
+                        }
+                }
+
+                .text-color-1 {
+                        color: #64607D;
+                }
+
+                .text-color-2 {
+                        color: #495057;
+                }
+
+                .btn-2 {
+                        padding: 16px 70px 16px 70px;
+                        border-radius: 2px;
+                }
+        </style>
+</head>
+
+<body>
+        <header class="header">
+                <!-- Navbar Starts Here -->
+                <div class="nav-bar container-fluid fixed-top z1">
+                        <div class="row d-flex align-items-center justify-content-between px-3 px-md-0">
+                                <div class="col-auto header-logo">
+                                        <a href="/">
+                                                <img class="img-fluid" src="assets/images/piit-logo.png" alt="PIIT Logo"
+                                                        style="height: 55px;">
+                                        </a>
+                                </div>
+
+                                <!-- Links -->
+                                <div class="col-auto nav-bar-links">
+                                        <ul class="d-flex gap-4">
+                                                <li class="dropdown">
+                                                        <a class="dropdown-item dropdown-toggle p-0"
+                                                                href="#">Programs</a>
+                                                        <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                                                        </ul>
+                                                </li>
+                                                <li class="dropdown">
+                                                        <a class="dropdown-item dropdown-toggle p-0" href="#">About
+                                                                Us</a>
+                                                        <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                                                        </ul>
+                                                </li>
+                                                <li class="dropdown">
+                                                        <a class="dropdown-item dropdown-toggle p-0"
+                                                                href="#">Admission</a>
+                                                        <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                                                        </ul>
+                                                </li>
+                                                <li class="dropdown">
+                                                        <a class="dropdown-item dropdown-toggle p-0" href="#">Student
+                                                                Life</a>
+                                                        <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                                                        </ul>
+                                                </li>
+                                                <li class="dropdown">
+                                                        <a class="dropdown-item dropdown-toggle p-0" href="#">Industry
+                                                                Connect</a>
+                                                        <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="">Program 1</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 2</a></li>
+                                                                <li><a class="dropdown-item" href="">Program 3</a></li>
+                                                        </ul>
+                                                </li>
+                                        </ul>
+                                </div>
+                                <div class="col-auto nav-btn">
+                                        <a href="" class="btn-primary btn-regular btn-pills">Book a free
+                                                consultation</a>
+                                </div>
+                                <div class="col-auto nav-toggle-icon">
+                                        <button type="button" class="btn">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                        viewBox="0 0 24 24">
+                                                        <path fill="currentColor"
+                                                                d="M3 6a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1m1.25 6a.75.75 0 0 1 .75-.75h15.19l-1.22-1.22a.75.75 0 1 1 1.06-1.06l2.5 2.5a.75.75 0 0 1 0 1.06l-2.5 2.5a.75.75 0 1 1-1.06-1.06l1.22-1.22H5a.75.75 0 0 1-.75-.75M4 17a1 1 0 1 0 0 2h12a1 1 0 1 0 0-2z" />
+                                                </svg>
+                                        </button>
+                                </div>
+
+                        </div>
+                </div>
+                <!-- Navbar Ends Here -->
+        </header>
+
+        <div class="content-wrapper">
+
+
+                <section class="banner p-md-5 p-4">
+                        <div class="container">
+                        <div class="row g-lg-4  pt-3 ">
+                                <div class="col-lg-5">
+                                        <h2 class="text-h2 color-primary text-justify mb-3">
+                                                The Premium Coding School That Delivers Real Career Outcomes
+                                        </h2>
+                                        <p class="text-para">
+                                                Industry-backed courses in AI/ML, Flutter, and Digital Marketing with
+                                                guaranteed internships, live projects, and career opportunities.
+                                        </p>
+
+                                </div>
+                                <div class="col-lg-7 ">
+
+                                </div>
+                        </div>
+                        </div>
+                </section>
+
+
+                <section class="students-back p-md-5 p-4">
+                        <div class="container">
+                                <div class="row text-center">
+                                        <h4 class="text-h3 color-primary mb-2 ">
+                                                What’s Holding Students Back in Their Careers?
+                                        </h4>
+                                        <p class="text-para text-color-2 fw-medium w-xl-50 mb-3 lh-150 mb-sm-0">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. 
+                                        </p>
+                                </div>
+                                <div class="row d-flex align-items-center">
+                                        <div class="col-lg-4">
+                                                <div class="img-fluid text-center h-100 mb-3 mb-md-0">
+                                                        <img src="assets/images/why-choose-us/Group 226.png"
+                                                                alt="Banner-Image" class="img-fluid">
+                                                </div>
+                                        </div>
+                                        <div class="col-lg-8 ">
+                                                <p class="text-para mb-3">The path to an IT career is blocked by
+                                                        outdated
+                                                        teaching, false placement promises, and theory-heavy courses.
+                                                        Without practical skills and real projects, students remain
+                                                        unprepared for the industry.</p>
+
+                                                <div class="row">
+                                                        <div class="text-small d-flex align-items-center gap-3 mb-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM17 15.59L15.59 17L12 13.41L8.41 17L7 15.59L10.59 12L7 8.41L8.41 7L12 10.59L15.59 7L17 8.41L13.41 12L17 15.59Z"
+                                                                                fill="#DC3545" />
+                                                                </svg>
+                                                                Courses not aligned with industry needs
+                                                        </div>
+                                                        <div class="text-small d-flex align-items-center gap-3 mb-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM17 15.59L15.59 17L12 13.41L8.41 17L7 15.59L10.59 12L7 8.41L8.41 7L12 10.59L15.59 7L17 8.41L13.41 12L17 15.59Z"
+                                                                                fill="#DC3545" />
+                                                                </svg>
+                                                                Promised placements, but no real internships
+                                                        </div>
+                                                        <div class="text-small d-flex align-items-center gap-3 mb-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM17 15.59L15.59 17L12 13.41L8.41 17L7 15.59L10.59 12L7 8.41L8.41 7L12 10.59L15.59 7L17 8.41L13.41 12L17 15.59Z"
+                                                                                fill="#DC3545" />
+                                                                </svg>
+                                                                Students left underprepared for careers
+                                                        </div>
+                                                        <div class="text-small d-flex align-items-center gap-3 mb-2">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM17 15.59L15.59 17L12 13.41L8.41 17L7 15.59L10.59 12L7 8.41L8.41 7L12 10.59L15.59 7L17 8.41L13.41 12L17 15.59Z"
+                                                                                fill="#DC3545" />
+                                                                </svg>
+                                                                Outdated, theory-heavy teaching.
+                                                        </div>
+
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </section>
+
+                <section class="see-difference p-md-5 p-4">
+                        <div class="container">
+                                <h3 class="text-h3 color-primary text-center mb-2">
+                                        Why Choose PIIT? See the Difference
+                                </h3>
+                                <p class="text-para text-color-2 semibold text-center mb-5 ">PIIT gives you real skills,
+                                        internships,
+                                        and industry-ready training that others don’t.</p>
+
+                                <div class="row">
+                                        <div class="col-lg-4">
+                                                <div class="features12 px-4 py-4">
+                                                        <h4 class="text-h4 mb-5">Feature</h4>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M13 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V9L13 2Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M13 2V9H20" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>Certification
+                                                        </div>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M14 2V8H20" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M16 13H8" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M16 17H8" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M10 9H9H8" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>
+                                                                Internship
+                                                        </div>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>
+                                                                Faculty
+                                                        </div>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M4 19.5C4 18.837 4.26339 18.2011 4.73223 17.7322C5.20107 17.2634 5.83696 17 6.5 17H20"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M6.5 2H20V22H6.5C5.83696 22 5.20107 21.7366 4.73223 21.2678C4.26339 20.7989 4 20.163 4 19.5V4.5C4 3.83696 4.26339 3.20107 4.73223 2.73223C5.20107 2.26339 5.83696 2 6.5 2Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>Course Focus
+                                                        </div>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M2 3H8C9.06087 3 10.0783 3.42143 10.8284 4.17157C11.5786 4.92172 12 5.93913 12 7V21C12 20.2044 11.6839 19.4413 11.1213 18.8787C10.5587 18.3161 9.79565 18 9 18H2V3Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M22 3H16C14.9391 3 13.9217 3.42143 13.1716 4.17157C12.4214 4.92172 12 5.93913 12 7V21C12 20.2044 12.3161 19.4413 12.8787 18.8787C13.4413 18.3161 14.2044 18 15 18H22V3Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>Learning Approach
+                                                        </div>
+                                                        <div class="text-para d-flex align-items-center gap-4 mb-5">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                                                        height="24" viewBox="0 0 24 24" fill="none">
+                                                                        <path d="M12 1C11.2044 1 10.4413 1.31607 9.87868 1.87868C9.31607 2.44129 9 3.20435 9 4V12C9 12.7956 9.31607 13.5587 9.87868 14.1213C10.4413 14.6839 11.2044 15 12 15C12.7956 15 13.5587 14.6839 14.1213 14.1213C14.6839 13.5587 15 12.7956 15 12V4C15 3.20435 14.6839 2.44129 14.1213 1.87868C13.5587 1.31607 12.7956 1 12 1Z"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M19 10V12C19 13.8565 18.2625 15.637 16.9497 16.9497C15.637 18.2625 13.8565 19 12 19C10.1435 19 8.36301 18.2625 7.05025 16.9497C5.7375 15.637 5 13.8565 5 12V10"
+                                                                                stroke="black" stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M12 19V23" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                        <path d="M8 23H16" stroke="black"
+                                                                                stroke-linecap="round"
+                                                                                stroke-linejoin="round" />
+                                                                </svg>Brand Voice
+                                                        </div>
+
+
+                                                </div>
+
+                                        </div>
+
+                                        <div class="col-lg-4">
+                                                <div class="feature3 px-4 py-4">
+                                                        <h4 class="text-h4  color-light mb-5">PIIT</h4>
+                                                        <div class="text-para  color-light mb-5">PIIT + Porlob
+                                                                Certificate
+                                                        </div>
+                                                        <div class="text-para color-light mb-5"> Guaranteed 6-Month
+                                                                Internship</div>
+                                                        <div class="text-para color-light mb-5">Industry-Experienced
+                                                                Mentors
+                                                        </div>
+                                                        <div class="text-para color-light mb-5">AI/ML • Flutter •
+                                                                Digital
+                                                                Marketing • Core IT</div>
+                                                        <div class="text-para color-light mb-5">Real Projects, Real
+                                                                Experience</div>
+                                                        <div class="text-para color-light mb-5">Youthful, Professional,
+                                                                Industry-Centric</div>
+
+
+                                                </div>
+                                        </div>
+                                        <div class="col-lg-4">
+                                                <div class="features13 px-1 py-4">
+                                                        <h4 class="text-h4  mb-5">Other Institutes</h4>
+                                                        <div class="text-para  mb-5">Institute-only
+                                                                Certificate</div>
+                                                        <div class="text-para  mb-5">No Guaranteed Internship
+                                                        </div>
+                                                        <div class="text-para  mb-5">Trainers with Limited
+                                                                Industry Exposure</div>
+                                                        <div class="text-para  mb-5">Mixed/Outdated Course
+                                                                Focus</div>
+                                                        <div class="text-para  mb-5">Theory-heavy, Lab-based
+                                                        </div>
+                                                        <div class="text-para  mb-5">Traditional & Old-school
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+
+                </section>
+                <section class="choose-piit p-md-5 p-4">
+                        <div class class="container">
+                                <h3 class="text-h3 color-primary text-center mb-2">
+                                        Why Choose PIIT?
+                                </h3>
+                                <p class="text-para text-color-2 semibold text-center mb-4 fw-medium w-xl-75">PIIT gives
+                                        you
+                                        guaranteed internships, real IT projects, expert mentors, and practical learning
+                                        designed to build career-ready professionals.</p>
+                                <div class="row g-4">
+                                        <div class="col-lg-4">
+                                                <div class="img-fluid text-center h-100">
+                                                        <img src="assets/images/training-img.png" alt="Banner Image"
+                                                                class="img-fluid">
+                                                </div>
+                                        </div>
+                                        <div class="col-lg-8">
+                                                <div class="row g-4">
+
+
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+
+                </section>
+
+                <section class="our-promise p-md-5 p-4 ">
+                        <div class="container">
+                        <div class="container1 px-5 d-flex flex-column align-items-center">
+                                <h3 class="text-h3 color-primary  mb-4">Our Promise, Your Future</h3>
+
+                                <div class="quote ">
+                                        <div class="left-quote">
+                                                <img src="assets/images/why-choose-us/left-quote.svg" alt="">
+                                        </div>
+
+                                        <p class="text-para color-light px-3 py-3 mb-4">At PIIT, we go beyond coding
+                                                classes. Backed
+                                                by
+                                                Porlob
+                                                Technologies
+                                                with 100+ IT projects, our courses focus on real industry needs. Every
+                                                student
+                                                gets a guaranteed 6-month internship on live projects, guided by expert
+                                                mentors.
+                                                With PIIT, you don’t just learn—you launch your career.</p>
+
+                                        <div class="right-quote">
+                                                <img src="assets/images/why-choose-us/right-quote.svg" alt="">
+                                        </div>
+
+
+                                </div>
+                        </div>
+                        </div>
+                </section>
+
+                <section class="journey  p-md-5 p-4">
+                        <div class="container">
+                        <h3 class="text-h3 color-primary text-center mb-2 mt-3">Start Your Journey with PIIT</h3>
+                        <p class="text-para text-center mb-5 w-xl-75 text-color-2">Discover the skills, mentorship, and
+                                real-world
+                                experience you need to launch a successful career. From counseling to internships, PIIT
+                                guides you every step of the way.</p>
+                        <div class="row justify-content-center p-md-5 p-4 g-0 g-md-4">
+                                <div class="col-lg-4 mb-5  mb-md-0">
+                                        <div class="feature-box text-start p-4 position-relative">
+                                                <img src="assets/images/why-choose-us/1.svg" alt="Number1"
+                                                        class="feature-number-img">
+                                                <h4 class="text-h4">Free Career Counseling</h4>
+                                                <p class="text-para color-primary">Get expert guidance to plan your
+                                                        career path – free session.</p>
+                                        </div>
+                                </div>
+                                <div class="col-lg-4 mb-5 mb-md-0 ">
+                                        <div class="feature-box  p-4 position-relative ">
+                                                <img src="assets/images/why-choose-us/2.svg" alt="Number2"
+                                                        class="feature-number-img">
+                                                <h4 class="text-h4 w-xl-75">Demo Class with PIIT Faculty</h4>
+                                                <p class="text-para color-primary w-xl-75">Experience a live demo class
+                                                        and
+                                                        learn directly from PIIT faculty.</p>
+                                        </div>
+                                </div>
+                                <div class="col-lg-4 ">
+                                        <div class="feature-box  p-4 position-relative">
+                                                <img src="assets/images/why-choose-us/3.svg" alt="Number3"
+                                                        class="feature-number-img">
+                                                <h4 class="text-h4 w-xl-75">Early Bird Offer – Limited Seats</h4>
+                                                <p class="text-para color-primary w-xl-75">Grab our early bird offer and
+                                                        secure
+                                                        your seat before the batch fills up.</p>
+                                        </div>
+                                </div>
+                        </div>
+                        <div class="row">
+                                <div class="text-center">
+                                        <button class="btn-primary btn-2 ">Enroll Now</button>
+                                </div>
+                        </div>
+                        </div>
+                </section>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- Buttons -->
+        <h1 style="margin-top: 200px;">PIIT</h1>
+        <button class="btn-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+                Submit
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+        </button>
+        <button class="btn-primary btn-regular">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+                Submit
+        </button>
+        <button class="btn-primary btn-small">Submit</button>
+        <br><br>
+        <button class="btn-primary btn-pills">Primary Pills</button>
+        <button class="btn-primary btn-regular btn-pills">Primary Pills</button>
+        <button class="btn-primary btn-small btn-pills">Primary Pills</button>
+        <br><br>
+        <button class="btn-secondary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+                Secondary
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+        </button>
+        <button class="btn-secondary btn-regular">Secondary</button>
+        <button class="btn-secondary btn-small">Secondary</button>
+        <br><br>
+        <button class="btn-secondary btn-pills">Secondary Pills</button>
+        <button class="btn-secondary btn-regular btn-pills">Secondary Pills</button>
+        <button class="btn-secondary btn-small btn-pills">Secondary Pills</button>
+
+        <hr>
+        <br>
+        <h1 class="btn-link">
+                Button Link
+        </h1>
+        <br><br>
+        <button class="btn-link">Button Link</button>
+
+        <button class="btn-link btn-small">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <g clip-path="url(#clip0_40_12114)">
+                                <path d="M10.0003 18.3332C14.6027 18.3332 18.3337 14.6022 18.3337 9.99984C18.3337 5.39746 14.6027 1.6665 10.0003 1.6665C5.39795 1.6665 1.66699 5.39746 1.66699 9.99984C1.66699 14.6022 5.39795 18.3332 10.0003 18.3332Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                <path d="M10 6.6665V9.99984" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M10 13.3335H10.0083" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                                <clipPath id="clip0_40_12114">
+                                        <rect width="20" height="20" fill="currentColor" />
+                                </clipPath>
+                        </defs>
+                </svg>
+                Button Link
+        </button>
+
+        <!-- JQuery -->
+        <script src="assets/js/jquery.min.js"></script>
+        <!-- Bootstrap -->
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <!-- Swiper -->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!-- Custom -->
+        <script src="assets/js/script.js"></script>
+        <script>
+                // Clone once via JS (not in HTML) for smooth infinite loop
+                const track = document.getElementById("textTrack");
+                track.innerHTML += track.innerHTML;
+
+                const logoTracks = document.querySelectorAll(".hiring-slide-wrapper");
+
+                logoTracks.forEach(track => {
+                        track.innerHTML += track.innerHTML;
+                });
+
+                // Certificate Swiper
+                const swiper = new Swiper('.certificate-slider', {
+                        loop: true,
+                        autoplay: {
+                                delay: 3000, // auto slide every 3s
+                                disableOnInteraction: false,
+                        },
+                        centeredSlides: true,
+                        slidesPerView: 1,
+                        pagination: {
+                                el: '.swiper-pagination',
+                                clickable: true,
+                        },
+                });
+
+        </script>
+</body>
+
+</html>
